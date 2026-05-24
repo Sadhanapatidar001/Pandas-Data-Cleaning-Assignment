@@ -1,0 +1,10 @@
+In this project, Python and the Pandas library were used to perform basic data exploration and cleaning on an ecommerce shopping dataset. The dataset was loaded from a CSV file into a Pandas DataFrame for analysis.
+
+Initially, the structure of the dataset was explored using functions such as head(), tail(), shape, columns, and dtypes to understand the data. Missing values were identified using isnull().sum(). Necessary cleaning operations were performed by filling missing values and removing rows containing unnecessary null values.
+
+Basic data manipulation operations were also carried out, including selecting specific columns and filtering rows based on conditions such as product ratings and prices. Duplicate records were detected and removed using the drop_duplicates() function to improve data quality.
+
+A new derived column named total_amount was created using the formula:
+total_amount=price×quantity
+
+Finally, the cleaned dataset was saved as a new CSV file named cleaned_dataset.csv. This project helped in understanding the fundamentals of data exploration, cleaning, and preprocessing using Pandas in Python. 
